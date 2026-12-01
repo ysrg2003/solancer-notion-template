@@ -4,7 +4,7 @@
 
 ![Price](https://img.shields.io/badge/full%20version-%2429%20until%20Dec%2017%20(then%20%2439)-7c6cff) ![Free Lite](https://img.shields.io/badge/Lite-free-2ea44f) ![Platform](https://img.shields.io/badge/platform-Notion-000000?logo=notion&logoColor=white) ![Language](https://img.shields.io/badge/language-English-blue) ![Billing](https://img.shields.io/badge/billing-one%20time%2C%20no%20subscription-orange)
 
-### [Try the free Lite demo](https://peach-tithonia-953.notion.site/Solancer-Lite-423cfd926e1481428676da8d776cb053) | [Get the full version on Payhip](https://payhip.com/b/bH5Qt) | [Ko-fi](https://ko-fi.com/s/3038aa210f) | [Website](https://solancer-notion-template.vercel.app/)
+### [Official site](https://solancer-notion-template.vercel.app/) | [Try the free Lite demo](https://peach-tithonia-953.notion.site/Solancer-Lite-423cfd926e1481428676da8d776cb053) | [Get the full version on Payhip](https://payhip.com/b/bH5Qt) | [Ko-fi](https://ko-fi.com/s/3038aa210f)
 
 ![Solancer cover](assets/solancer-cover.png)
 
@@ -47,7 +47,7 @@ Chart tabs need Notion Plus or a free trial. The free Notion plan allows one cha
 2. Want the full version? [Payhip](https://payhip.com/b/bH5Qt) or [Ko-fi](https://ko-fi.com/s/3038aa210f). Both give you a Notion duplicate link.
 3. Read the [setup guide](https://solancer-notion-template.vercel.app/guide/notion-crm-for-freelancers/).
 
-### [Free Lite](https://solancer-notion-template.vercel.app/free/) | [Buy full: Payhip](https://payhip.com/b/bH5Qt) | [Ko-fi](https://ko-fi.com/s/3038aa210f)
+### [Official site](https://solancer-notion-template.vercel.app/) | [Free Lite](https://solancer-notion-template.vercel.app/free/) | [Buy full: Payhip](https://payhip.com/b/bH5Qt) | [Ko-fi](https://ko-fi.com/s/3038aa210f)
 
 ---
 
